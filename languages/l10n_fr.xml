@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <!-- Menu des paramètres -->
+        <text name="fap_settings_section" text="Prix selon la surface cultivable"/>
+        <text name="fap_settings_pfFactor" text="Facteur de prix Precision Farming"/>
+        <text name="fap_settings_pfFactor_tooltip" text="Precision Farming ajuste le prix de la parcelle avec son propre facteur (environ 0,8 à 1,25 par champ). Activé : le facteur reste dans le prix. Désactivé : le prix dépend uniquement de la surface du champ. N'a d'effet qu'avec Precision Farming. En multijoueur, seul un administrateur peut le modifier."/>
+    </texts>
+</l10n>

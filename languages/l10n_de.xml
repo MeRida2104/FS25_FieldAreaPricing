@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <!-- Einstellungsmenü -->
+        <text name="fap_settings_section" text="Feldflächen-Preise"/>
+        <text name="fap_settings_pfFactor" text="Precision-Farming-Preisfaktor"/>
+        <text name="fap_settings_pfFactor_tooltip" text="Precision Farming passt den Grundstückspreis mit einem eigenen Faktor an (etwa 0,8 bis 1,25 je Feld). An: Der Faktor bleibt im Preis. Aus: Der Preis richtet sich nur nach der Feldfläche. Wirkt nur mit Precision Farming. Im Multiplayer kann das nur ein Admin ändern."/>
+    </texts>
+</l10n>

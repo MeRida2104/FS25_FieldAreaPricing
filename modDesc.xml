@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="117">
+    <author>MeRida</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Field Area Pricing</en>
+        <de>Feldflächen-Preise</de>
+        <fr>Prix Selon La Surface Cultivable</fr>
+    </title>
+    <description>
+        <en><![CDATA[
+You only pay for the land you can farm: farmland prices are based on the cultivable field area instead of the total farmland area. Farmyards, forests, meadows and paths no longer drive up the price of a field.
+
+Base game: price = price per ha x farmland area x price factor
+This mod: price = price per ha x field area x price factor
+Example without Precision Farming: a 2.0 ha farmland with a 1.5 ha field costs 75% of the base game price.
+
+How prices are calculated:
+- Field area from Precision Farming if it is active, otherwise from the map
+- Farmland without a field (farmyard, forest, meadow) keeps the base game price. This also applies if the field covers less than 5% of the farmland
+- Price per ha and price factors of the map stay unchanged, fixed prices set by the map are not touched
+- Selling pays the same price as buying
+
+Setting (Settings > Game Settings, section Field Area Pricing):
+- Precision Farming price factor: Precision Farming adjusts farmland prices with its own factor. On (default): the factor stays in the price. Off: the price depends on the field area only. Only shown when Precision Farming is active.
+The setting is saved with the savegame. In multiplayer only an admin can change it, and all players use the same value.
+
+Hotkeys: none
+
+Notes:
+- Not compatible with other mods that change farmland prices, e.g. Farmland Market
+
+Bug reports and questions: https://github.com/MeRida2104/FS25_FieldAreaPricing
+]]></en>
+        <de><![CDATA[
+Bezahlt wird nur, was sich bewirtschaften lässt: Der Grundstückspreis richtet sich nach der Feldfläche statt nach der gesamten Grundstücksfläche. Hofflächen, Wald, Wiesen und Wege treiben den Preis eines Feldes nicht mehr in die Höhe.
+
+Grundspiel: Preis = Hektarpreis x Grundstücksfläche x Preisfaktor
+Dieser Mod: Preis = Hektarpreis x Feldfläche x Preisfaktor
+Beispiel ohne Precision Farming: Ein Grundstück mit 2,0 ha und einem Feld von 1,5 ha kostet 75 % des Preises aus dem Grundspiel.
+
+So wird gerechnet:
+- Die Feldfläche kommt von Precision Farming, wenn es aktiv ist, sonst aus der Karte
+- Grundstücke ohne Feld (Hof, Wald, Wiese) kosten so viel wie im Grundspiel. Das gilt auch, wenn das Feld weniger als 5 % des Grundstücks ausmacht
+- Hektarpreis und Preisfaktoren der Karte bleiben gleich, feste Preise aus der Karte werden nicht verändert
+- Beim Verkauf gibt es denselben Preis wie beim Kauf
+
+Einstellung (Einstellungen > Spieleinstellungen, Abschnitt Feldflächen-Preise):
+- Precision-Farming-Preisfaktor: Precision Farming passt Grundstückspreise mit einem eigenen Faktor an. An (Standard): Der Faktor bleibt im Preis. Aus: Der Preis richtet sich nur nach der Feldfläche. Wird nur mit Precision Farming angezeigt.
+Die Einstellung wird mit dem Spielstand gespeichert. Im Multiplayer kann sie nur ein Admin ändern, alle Spieler rechnen mit demselben Wert.
+
+Tastenkombinationen: keine
+
+Hinweise:
+- Nicht kompatibel mit anderen Mods, die Grundstückspreise ändern, z. B. Farmland Market
+
+Fehlermeldungen und Fragen: https://github.com/MeRida2104/FS25_FieldAreaPricing
+]]></de>
+        <fr><![CDATA[
+Vous ne payez que ce que vous pouvez cultiver : le prix d'une parcelle dépend de la surface cultivable du champ et non plus de la surface totale de la parcelle. Cours de ferme, forêts, prairies et chemins ne font plus grimper le prix d'un champ.
+
+Jeu de base : prix = prix par ha x surface de la parcelle x facteur de prix
+Ce mod : prix = prix par ha x surface du champ x facteur de prix
+Exemple sans Precision Farming : une parcelle de 2,0 ha avec un champ de 1,5 ha coûte 75 % du prix du jeu de base.
+
+Calcul des prix :
+- La surface du champ vient de Precision Farming s'il est actif, sinon de la carte
+- Les parcelles sans champ (cour de ferme, forêt, prairie) gardent le prix du jeu de base. C'est aussi le cas si le champ couvre moins de 5 % de la parcelle
+- Le prix par ha et les facteurs de prix de la carte restent inchangés, les prix fixes définis par la carte ne sont pas modifiés
+- À la vente, vous recevez le même prix qu'à l'achat
+
+Paramètre (Paramètres > Paramètres de jeu, section Prix selon la surface cultivable) :
+- Facteur de prix Precision Farming : Precision Farming ajuste le prix des parcelles avec son propre facteur. Activé (par défaut) : le facteur reste dans le prix. Désactivé : le prix dépend uniquement de la surface du champ. Affiché uniquement si Precision Farming est actif.
+Le paramètre est enregistré avec la sauvegarde. En multijoueur, seul un administrateur peut le modifier, et tous les joueurs utilisent la même valeur.
+
+Raccourcis clavier : aucun
+
+Remarques :
+- Incompatible avec d'autres mods qui modifient le prix des parcelles, par ex. Farmland Market
+
+Signaler un bug ou poser une question : https://github.com/MeRida2104/FS25_FieldAreaPricing
+]]></fr>
+    </description>
+
+    <iconFilename>icon_FieldAreaPricing.dds</iconFilename>
+    <multiplayer supported="true"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/FieldAreaPricing.lua"/>
+        <sourceFile filename="scripts/FieldAreaPricingSettings.lua"/>
+    </extraSourceFiles>
+
+    <l10n filenamePrefix="languages/l10n"/>
+</modDesc>

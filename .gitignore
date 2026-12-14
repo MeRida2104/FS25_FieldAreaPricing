@@ -1,0 +1,11 @@
+# Referenz-Mods (nur lokale API-Vorlage, nicht committen)
+reference/
+
+# Gebaute Mod-Archive
+*.zip
+
+# Log-Kopien aus dem Spiel (enthalten lokale Pfade)
+FieldAreaPricing-Logs/
+
+# Arbeitsnotizen (lokale Pfade, Testprotokolle)
+CLAUDE.md

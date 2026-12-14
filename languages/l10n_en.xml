@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <!-- Settings menu -->
+        <text name="fap_settings_section" text="Field Area Pricing"/>
+        <text name="fap_settings_pfFactor" text="Precision Farming price factor"/>
+        <text name="fap_settings_pfFactor_tooltip" text="Precision Farming adjusts the farmland price with its own factor (about 0.8 to 1.25 per field). On: the factor stays in the price. Off: the price depends on the field area only. Only has an effect with Precision Farming. In multiplayer only an admin can change this."/>
+    </texts>
+</l10n>
